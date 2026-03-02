@@ -1,0 +1,67 @@
+
+
+
+Parte 1 – Requisitos Funcionais
+RF01 – O sistema deve permitir o cadastro de pacientes com informações pessoais e de contato.
+
+RF02 – O sistema deve permitir o cadastro de dentistas com suas especialidades e horários de atendimento.
+
+RF03 – O sistema deve possibilitar o agendamento de consultas, vinculando paciente, dentista, data e horário.
+
+RF04 – O sistema deve permitir o cancelamento de consultas previamente agendadas.
+
+RF05 – O sistema deve disponibilizar a visualização da agenda por dentista, mostrando horários livres e ocupados.
+
+Parte 2 – Atores e Casos de Uso
+Atores
+Paciente – Solicita agendamento ou cancelamento de consulta.
+
+Dentista – Visualiza sua agenda e confirma atendimentos.
+
+Recepcionista/Administrador – Gerencia cadastros, agenda e cancelamentos.
+
+Casos de Uso
+Cadastrar paciente
+
+Cadastrar dentista
+
+Agendar consulta
+
+Cancelar consulta
+
+Visualizar agenda por dentista
+
+Parte 3 – Sequência Simplificada (Caso de Uso: Agendar Consulta)
+Ator (Paciente ou Recepcionista) acessa a opção Agendar Consulta.
+
+Sistema solicita identificação do paciente.
+
+Ator seleciona o paciente cadastrado ou realiza novo cadastro.
+
+Sistema exibe lista de dentistas disponíveis e seus horários.
+
+Ator escolhe dentista, data e horário desejado.
+
+Sistema verifica disponibilidade do horário.
+
+Sistema confirma o agendamento e registra no histórico.
+
+Ator recebe confirmação da consulta.
+
+Parte 4 – Estrutura de Dados
+Entidades Principais
+Paciente: ID, Nome, CPF, Telefone, Email, Data de Nascimento.
+
+Dentista: ID, Nome, CRO, Especialidade, Telefone, Email.
+
+Consulta: ID, Data, Horário, Status (Agendada/Cancelada), ID_Paciente, ID_Dentista.
+
+Parte 5 – Dicionário de Dados
+Entidade: Paciente
+Campo	Tipo	Descrição
+ID_Paciente	Inteiro	Identificador único do paciente
+Nome	Texto	Nome completo do paciente
+CPF	Texto	Documento de identificação
+Telefone	Texto	Número de contato do paciente
+Email	Texto	Endereço eletrônico do paciente
+Data_Nascimento	Data Data de nascimento do paciente.
